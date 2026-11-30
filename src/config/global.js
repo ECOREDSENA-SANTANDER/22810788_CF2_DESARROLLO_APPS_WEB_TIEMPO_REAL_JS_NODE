@@ -155,7 +155,7 @@ export default {
         'conjunto de reglas y protocolos que permite la comunicación entre distintas aplicaciones de <em>software</em>. En el contexto del desarrollo web con Node.js, Express facilita la construcción de la API del servidor definiendo las rutas y respuestas disponibles para los clientes.',
     },
     {
-      termino: 'Broadcast',
+      termino: '<em>Broadcast</em>',
       significado:
         'método de transmisión en Socket.IO mediante el cual el servidor envía un evento a todos los clientes conectados simultáneamente, con excepción del emisor original. Se implementa con socket.broadcast.emit().',
     },
