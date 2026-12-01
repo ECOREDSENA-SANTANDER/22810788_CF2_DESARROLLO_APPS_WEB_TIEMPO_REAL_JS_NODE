@@ -192,7 +192,7 @@ export default {
     {
       termino: 'IDE (Entorno de Desarrollo Integrado)',
       significado:
-        'plataforma de <em>software</em> que centraliza en una sola interfaz las herramientas esenciales del desarrollo: editor de código, terminal integrada y depurador. En el ecosistema Node.js, visual studio code es el ide de referencia en la industria.',
+        'plataforma de <em>software</em> que centraliza en una sola interfaz las herramientas esenciales del desarrollo: editor de código, terminal integrada y depurador. En el ecosistema Node.js, Visual Studio Code es el IDE de referencia en la industria.',
     },
     {
       termino: '<em>Localhost</em>',
